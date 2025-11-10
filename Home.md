@@ -25,3 +25,24 @@ Welcome to the giftwiseproject-selt_2025_team_07 wiki!
 * Discussed potential user stories for Sprint 1 and overall project structure
 
 * Talked through initial task division among members
+
+
+
+
+## 2025-11-07 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+### Agenda / Discussion Points:
+
+Finalized which user stories will be implemented in Sprint 1
+
+Discussed task ownership and who will handle each story
+
+### Next Steps:
+
+Begin implementation of assigned stories
+
+Write Cucumber tests for each feature
+
+Reviewed progress made since last meeting and confirmed setup completion
