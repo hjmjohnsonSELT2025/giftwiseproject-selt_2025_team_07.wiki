@@ -46,3 +46,23 @@ Begin implementation of assigned stories
 Write Cucumber tests for each feature
 
 Reviewed progress made since last meeting and confirmed setup completion
+
+
+
+## 2025-11-10 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+### Agenda / Discussion Points:
+
+Reviewed overall progress of Sprint 1 stories
+
+Verified all stories were added as issues on github
+
+Discussed story point allocation for each user story to estimate effort and track progress
+
+Decisions & Outcomes:
+
+Agreed to add or refine user stories mid-sprint if any are missed or new needs arise
+
+Agreed to wrap up Sprint 1 by end of the week
