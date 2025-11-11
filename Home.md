@@ -11,4 +11,4 @@ Our goal is to make gift planning more meaningful and organised - both for indiv
 
 [Project Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/Project_Summary) - Overview of the project objectives
 
-Team Members : Manikanta Macha, Sanjana Reddy Peddi, Yashwanth Kumar Mogili, Akshith Reddy Musku
+Team Members : [Manikanta Macha](https://github.com/machamanikanta830), [Sanjana Reddy Peddi](https://github.com/sanjanareddy333), [Yashwanth Kumar Mogili](https://github.com/yashwanthmogili), [Akshith Reddy Musku](https://github.com/akshithreddymar)
