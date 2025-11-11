@@ -1,6 +1,6 @@
 # **GiftWise** Project - Team 07
 
-Welcome to the official Wiki for the GiftWise Project (SELT 2025, Team 07)
+Welcome to the official Wiki for the GiftWise Project (SELT 2025, Team 07):
 A collaborative platform designed to simplify and personalise the gift-giving experience using AI-driven recommendations.
 
 **Overview:**
