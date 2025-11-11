@@ -1,9 +1,9 @@
-GiftWise Project - Team 07
+# **GiftWise** Project - Team 07
 
 Welcome to the official Wiki for the GiftWise Project (SELT 2025, Team 07)
 A collaborative platform designed to simplify and personalise the gift-giving experience using AI-driven recommendations.
 
-Overview
+**Overview:**
 GiftWise is a web-based platform built using Ruby on Rails
 Our goal is to make gift planning more meaningful and organised - both for individuals and teams.
 
