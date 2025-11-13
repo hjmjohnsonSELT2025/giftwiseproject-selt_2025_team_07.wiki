@@ -65,3 +65,24 @@ Decisions & Outcomes:
 Agreed to add or refine user stories mid-sprint if any are missed or new needs arise
 
 Agreed to wrap up Sprint 1 by end of the week
+
+
+## 2025-11-12 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+### Agenda / Discussion Points:
+
+**What we did so far:**
+Reviewed the overall progress of Sprint 1 and confirmed that all assigned user stories are moving as planned. A few stories were refined and updated based on recent feedback, and each team member shared their individual progress.
+
+**Next steps:**
+Focus on completing the remaining user stories, performing final testing, and preparing for sprint closure by the end of the week.
+
+**Dependencies / Blockers:**
+Awaiting confirmation on a few user stories from team members.
+
+**Decisions & Outcomes:**
+Planned to improve collaboration and communication for faster issue resolution.
+
+
