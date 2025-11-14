@@ -86,3 +86,44 @@ Awaiting confirmation on a few user stories from team members.
 Planned to improve collaboration and communication for faster issue resolution.
 
 
+
+## 2025-11-14 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+### Agenda / Discussion Points:
+
+**What we did so far:**
+Reviewed the overall progress of Sprint 1 and confirmed that all assigned user stories are moving as planned. A few stories were refined and updated based on recent feedback, and each team member shared their individual progress.
+
+**Next steps:**
+Focus on completing the remaining user stories, performing final testing, and preparing for sprint closure by the end of the week.
+
+**Dependencies / Blockers:**
+Awaiting confirmation on a few user stories from team members.
+
+**Decisions & Outcomes:**
+Planned to improve collaboration and communication for faster issue resolution.
+
+## 2025-11-14 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**What We Did So Far**
+
+Collected progress updates from all team members. Most of the user stories of sprint 1 are completed, while code coverage and deployment tasks are still pending. We also practiced pair programming to efficiently handle several tasks together.
+
+**Next Steps**
+
+Agreed to focus on improving code coverage and ensuring that all test scenarios pass successfully before closing the sprint.
+
+**Dependencies and Blockers**
+
+There are currently no major dependencies or blockers  everything is progressing smoothly.
+
+**Decisions & Outcomes**
+
+Continued emphasis on teamwork and thorough testing to maintain quality before deployment.
+
+
+
