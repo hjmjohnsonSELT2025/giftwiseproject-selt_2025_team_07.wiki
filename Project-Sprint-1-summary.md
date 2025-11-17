@@ -39,3 +39,6 @@ We implemented key event features such as creating events, viewing events, and a
 
 18) Code Coverage Setup – Sprint 1 : All team members. We made to reach 90% coverage in this sprint.
 
+**Challenges faced and  Collaboration Summary**
+
+We faced a merge conflict while deploying to the dev branch, but we resolved it manually without major issues. Overall, the sprint went smoothly because we created separate branches, collaborated effectively, and followed a clean workflow. We also used pair programming for several tasks, which helped us share knowledge, solve issues faster, and maintain consistent code quality. This approach reduced most conflicts and kept development organized. In the next sprint, we will focus on improving our coordination even further to streamline merging, reduce conflicts, and maintain an even cleaner workflow.
