@@ -125,5 +125,33 @@ There are currently no major dependencies or blockers  everything is progressing
 
 Continued emphasis on teamwork and thorough testing to maintain quality before deployment.
 
+## 2025-11-17 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**What We Did So Far**
+
+We successfully completed Sprint 1, and everyone took a short break over the weekend.
+
+**Next Steps**
+
+Manikanta will work on UI improvements for the dashboard.
+
+Sanjana will work on the reported bug.
+
+Yashwanth will improve form validations.
+
+Akshith will enhance the UI for the search feature.
+
+The team agreed to begin focusing on Sprint 2. We discussed and finalized the user stories to take up this semester.
+
+**Dependencies and Blockers**
+
+There are no major dependencies or blockers at the moment. Everything is progressing smoothly.
+
+**Decisions & Outcomes**
+
+Responsibilities for each team member were clearly assigned and thee team is aligned and ready to begin the next sprint.
+
 
 
