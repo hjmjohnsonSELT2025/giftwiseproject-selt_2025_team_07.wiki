@@ -153,5 +153,31 @@ There are no major dependencies or blockers at the moment. Everything is progres
 
 Responsibilities for each team member were clearly assigned and thee team is aligned and ready to begin the next sprint.
 
+## 2025-11-19 – Team Discussion (In-Person)
 
+Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**What We Did So Far**
+
+The team reviewed the advancements made in Sprint 1 and confirmed that several user stories were successfully completed.
+
+Sanjana completed work on user stories #45 and #53.
+
+Yashwanth focused on #48.
+
+Manikanta handled #23.
+
+Akshith worked on #52.
+
+**Next Steps**
+
+Th During the discussion, the team finalized the set of user stories that will be addressed over the remainder of the Sprint.
+
+**Dependencies & Blockers**
+
+No significant obstacles or external dependencies were identified. The project remains on track without any concerns impeding progress.
+
+**Decisions & Outcomes**
+
+The team concluded that enhancing the test cases will be a priority moving forward to ensure better coverage and reliability.
 
