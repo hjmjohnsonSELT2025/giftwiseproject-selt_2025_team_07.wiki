@@ -171,7 +171,7 @@ Akshith worked on #52.
 
 **Next Steps**
 
-Th During the discussion, the team finalized the set of user stories that will be addressed over the remainder of the Sprint.
+The During the discussion, the team finalized the set of user stories that will be addressed over the remainder of the Sprint.
 
 **Dependencies & Blockers**
 
@@ -180,4 +180,68 @@ No significant obstacles or external dependencies were identified. The project r
 **Decisions & Outcomes**
 
 The team concluded that enhancing the test cases will be a priority moving forward to ensure better coverage and reliability.
+
+
+## 2025-11-21 – Team Discussion (In-Person)
+
+Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+
+**What We Did So Far**
+
+The team has completed the implementation of several user stories in sprint 2.
+
+**Next Steps**
+
+The team finalized the list of user stories that will be worked on for the remainder of the Sprint.
+
+**Dependencies & Blockers**
+
+No major blockers or external dependencies were reported. The project is progressing smoothly without any issues affecting the timeline.
+
+**Decisions & Outcomes**
+
+The team agreed to prioritize improving test cases to achieve better test coverage and enhance overall reliability.
+
+
+## 2025-11-24 – Team Discussion (In-Person)
+
+Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**Progress So Far**
+
+The team has completed implementation for nearly all user stories.
+
+**Next Steps**
+
+Sanjana will focus on improving code coverage, and all team members agreed to review the user stories they previously worked on.
+
+**Dependencies & Blockers**
+
+No major blockers or external dependencies were identified. The project continues to progress as planned.
+
+Decisions & Outcomes
+
+The team decided to prioritize enhancing test cases to improve code coverage and overall system reliability.
+
+## 2025-11-26 – Team Discussion (In-Person)
+
+Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**Progress So Far**
+
+The team has completed the implementation of all user stories planned for Sprint 2.
+
+**Next Steps**
+
+Manikanta agreed to deploy the project by tomorrow. Since the deployment will be completed before the Thanksgiving break, the team decided not to meet on Friday.
+
+**Dependencies & Blockers**
+
+No major blockers or external dependencies were noted. The project is moving forward smoothly.
+
+**2025-11-28 – No Meeting**
+
+
+
 
