@@ -155,7 +155,7 @@ Responsibilities for each team member were clearly assigned and thee team is ali
 
 ## 2025-11-19 – Team Discussion (In-Person)
 
-Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
 
 **What We Did So Far**
 
@@ -184,7 +184,7 @@ The team concluded that enhancing the test cases will be a priority moving forwa
 
 ## 2025-11-21 – Team Discussion (In-Person)
 
-Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
 
 
 **What We Did So Far**
@@ -206,7 +206,7 @@ The team agreed to prioritize improving test cases to achieve better test covera
 
 ## 2025-11-24 – Team Discussion (In-Person)
 
-Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
 
 **Progress So Far**
 
@@ -226,7 +226,7 @@ The team decided to prioritize enhancing test cases to improve code coverage and
 
 ## 2025-11-26 – Team Discussion (In-Person)
 
-Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
 
 **Progress So Far**
 
@@ -240,7 +240,7 @@ Manikanta agreed to deploy the project by tomorrow. Since the deployment will be
 
 No major blockers or external dependencies were noted. The project is moving forward smoothly.
 
-**2025-11-28 – No Meeting**
+## 2025-11-28 – No Meeting
 
 
 
