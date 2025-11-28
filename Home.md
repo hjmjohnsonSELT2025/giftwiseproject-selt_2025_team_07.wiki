@@ -11,7 +11,7 @@ Our goal is to make gift planning more meaningful and organised - both for indiv
 
 [Project Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/Project_Summary) - Overview of the project objectives
 
-[SPRINT1Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/Project-Sprint-1-summary) - Overview of Userstories done in sprint 1
+[SPRINT1Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/SPRINT1Summary) - Overview of Userstories done in sprint 1
 
 [SPRINT2Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/Sprint2Summary) - Overview of Userstories done in sprint 2
 
