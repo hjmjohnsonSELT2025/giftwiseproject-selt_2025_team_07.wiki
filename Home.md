@@ -13,5 +13,7 @@ Our goal is to make gift planning more meaningful and organised - both for indiv
 
 [SPRINT1Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/Project-Sprint-1-summary) - Overview of Userstories done in sprint 1
 
+[SPRINT2Summary](https://github.com/hjmjohnsonSELT2025/giftwiseproject-selt_2025_team_07/wiki/Sprint2Summary) - Overview of Userstories done in sprint 2
+
 
 Team Members : [Manikanta Macha](https://github.com/machamanikanta830), [Sanjana Reddy Peddi](https://github.com/sanjanareddy333), [Yashwanth Kumar Mogili](https://github.com/yashwanthmogili), [Akshith Reddy Musku](https://github.com/akshithreddymar)
