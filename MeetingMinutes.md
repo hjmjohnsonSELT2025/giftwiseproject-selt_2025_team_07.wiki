@@ -74,15 +74,19 @@ Agreed to wrap up Sprint 1 by end of the week
 ### Agenda / Discussion Points:
 
 **What we did so far:**
+
 Reviewed the overall progress of Sprint 1 and confirmed that all assigned user stories are moving as planned. A few stories were refined and updated based on recent feedback, and each team member shared their individual progress.
 
 **Next steps:**
+
 Focus on completing the remaining user stories, performing final testing, and preparing for sprint closure by the end of the week.
 
 **Dependencies / Blockers:**
+
 Awaiting confirmation on a few user stories from team members.
 
 **Decisions & Outcomes:**
+
 Planned to improve collaboration and communication for faster issue resolution.
 
 
@@ -252,6 +256,7 @@ No major blockers or external dependencies were noted. The project is moving for
 The team successfully completed Sprint 2.
 
 **Next Steps**
+
  Reviewed feedback, identified areas for improvement, and examined the remaining user stories. Priorities for the upcoming tasks were established, and moved remaining UserStories to Sprint1.
 
 **Dependencies & Blockers**
@@ -269,6 +274,7 @@ There are currently no significant blockers or external dependencies. The projec
 The team is actively working on Sprint 3. Manikanta completed a full UI test and identified an issue with the gift-idea generation feature.
 
 **Next Steps**
+
 All team members will continue progressing on their assigned stories. Manikanta will focus on resolving the API-related issue he encountered.
 
 **Dependencies & Blockers**
@@ -285,6 +291,7 @@ No major blockers or external dependencies were reported. Overall, the project i
 The team continued making progress on Sprint 3. Manikanta identified the root cause for the earlier issue. The group also met with the TA and gathered valuable feedback and insights.
 
 **Next Steps**
+
 Yashwanth will focus on implementing the event email–sending functionality.
 
 Manikanta and Sanjana will concentrate on the collaboration-related tasks.
