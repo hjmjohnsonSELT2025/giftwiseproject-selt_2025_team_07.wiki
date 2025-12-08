@@ -243,5 +243,55 @@ No major blockers or external dependencies were noted. The project is moving for
 ## 2025-11-28 – No Meeting
 
 
+## 2025-12-01 – Team Discussion (In-Person)
 
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**Progress So Far**
+
+The team successfully completed Sprint 2.
+
+**Next Steps**
+ Reviewed feedback, identified areas for improvement, and examined the remaining user stories. Priorities for the upcoming tasks were established, and moved remaining UserStories to Sprint1.
+
+**Dependencies & Blockers**
+
+There are currently no significant blockers or external dependencies. The project is progressing smoothly.
+
+
+
+## 2025-12-03 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**Progress So Far**
+
+The team is actively working on Sprint 3. Manikanta completed a full UI test and identified an issue with the gift-idea generation feature.
+
+**Next Steps**
+All team members will continue progressing on their assigned stories. Manikanta will focus on resolving the API-related issue he encountered.
+
+**Dependencies & Blockers**
+
+No major blockers or external dependencies were reported. Overall, the project is moving ahead without disruptions
+
+
+## 2025-12-04 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**Progress So Far**
+
+The team continued making progress on Sprint 3. Manikanta identified the root cause for the earlier issue. The group also met with the TA and gathered valuable feedback and insights.
+
+**Next Steps**
+Yashwanth will focus on implementing the event email–sending functionality.
+
+Manikanta and Sanjana will concentrate on the collaboration-related tasks.
+
+Akshith will continue developing the budget tracking feature.
+
+**Dependencies & Blockers**
+
+No significant blockers or external dependencies were identified. The project remains on track and is progressing smoothly.
 
