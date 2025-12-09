@@ -282,7 +282,7 @@ All team members will continue progressing on their assigned stories. Manikanta 
 No major blockers or external dependencies were reported. Overall, the project is moving ahead without disruptions
 
 
-## 2025-12-04 – Team Discussion (In-Person)
+## 2025-12-05 – Team Discussion (In-Person)
 
 ### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
 
@@ -302,3 +302,24 @@ Akshith will continue developing the budget tracking feature.
 
 No significant blockers or external dependencies were identified. The project remains on track and is progressing smoothly.
 
+## 2025-12-08 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**What We Did So Far**:
+
+The team reviewed the current progress of Sprint 3. Updates were shared on ongoing tasks discussed in the previous meeting. Manikanta and Sanjana reported progress on collaboration-related features, Akshith shared updates on the budget tracking functionality, and Yashwanth discussed initial work on the event email–sending feature. The team also revisited feedback received from the TA to ensure alignment with expectations.
+
+**Next Steps**
+
+Continue implementation of the remaining Sprint 3 user stories.
+
+Complete pending features and begin integration testing.
+
+Focus on resolving minor issues identified during recent testing.
+
+Prepare for final validation and review before sprint completion.
+
+**Dependencies & Blockers**
+
+No major dependencies or blockers were identified at this time. All tasks are progressing as planned.
