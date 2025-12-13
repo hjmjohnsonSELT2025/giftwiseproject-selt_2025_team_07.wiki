@@ -109,25 +109,6 @@ Awaiting confirmation on a few user stories from team members.
 **Decisions & Outcomes:**
 Planned to improve collaboration and communication for faster issue resolution.
 
-## 2025-11-14 – Team Discussion (In-Person)
-
-### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
-
-**What We Did So Far**
-
-Collected progress updates from all team members. Most of the user stories of sprint 1 are completed, while code coverage and deployment tasks are still pending. We also practiced pair programming to efficiently handle several tasks together.
-
-**Next Steps**
-
-Agreed to focus on improving code coverage and ensuring that all test scenarios pass successfully before closing the sprint.
-
-**Dependencies and Blockers**
-
-There are currently no major dependencies or blockers  everything is progressing smoothly.
-
-**Decisions & Outcomes**
-
-Continued emphasis on teamwork and thorough testing to maintain quality before deployment.
 
 ## 2025-11-17 – Team Discussion (In-Person)
 
@@ -288,33 +269,16 @@ No major blockers or external dependencies were reported. Overall, the project i
 
 **Progress So Far**
 
-
-Manikanta completed work on the roles feature.
-Sanjana implemented an account lock mechanism after five failed login attempts.
-Akshith finished working on UI improvements.
-Yashwanth continued working on email notifications for order status updates.
+The team continued making progress on Sprint 3. Manikanta identified the root cause for the earlier issue. The group also met with the TA and gathered valuable feedback and insights.
 
 **Next Steps**
 
-All team members will focus on testing the UI for the tasks they completed and will make any necessary improvements based on the test results.
+All team members will continue progressing on their assigned stories.
 
 **Dependencies & Blockers**
 
 No major blockers or external dependencies were identified. The project is progressing smoothly without any interruptions.
 
-The team continued making progress on Sprint 3. Manikanta identified the root cause for the earlier issue. The group also met with the TA and gathered valuable feedback and insights.
-
-**Next Steps**
-
-Yashwanth will focus on implementing the event email–sending functionality.
-
-Manikanta and Sanjana will concentrate on the collaboration-related tasks.
-
-Akshith will continue developing the budget tracking feature.
-
-**Dependencies & Blockers**
-
-No significant blockers or external dependencies were identified. The project remains on track and is progressing smoothly.
 
 ## 2025-12-08 – Team Discussion (In-Person)
 
