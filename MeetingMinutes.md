@@ -98,10 +98,10 @@ Planned to improve collaboration and communication for faster issue resolution.
 ### Agenda / Discussion Points:
 
 **What we did so far:**
-Reviewed the overall progress of Sprint 1 and confirmed that all assigned user stories are moving as planned. A few stories were refined and updated based on recent feedback, and each team member shared their individual progress.
+Reviewed the overall progress of Sprint 1 and confirmed that all assigned user stories are moving as planned. \
 
 **Next steps:**
-Focus on completing the remaining user stories, performing final testing, and preparing for sprint closure by the end of the week.
+The team will prioritize thorough testing to ensure overall consistency and correctness of all implemented features.
 
 **Dependencies / Blockers:**
 Awaiting confirmation on a few user stories from team members.
