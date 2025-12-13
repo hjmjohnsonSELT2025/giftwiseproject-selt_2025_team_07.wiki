@@ -323,3 +323,26 @@ Prepare for final validation and review before sprint completion.
 **Dependencies & Blockers**
 
 No major dependencies or blockers were identified at this time. All tasks are progressing as planned.
+
+## 2025-12-10 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**What We Did So Far**:
+
+The team reviewed the current progress of Sprint 3. Members shared updates on the tasks discussed during the previous meeting.
+Manikanta has completed the collaboration task.
+Sanjan has finished the Direct Messaging feature.
+Akshith implemented the cart functionality and order status tracking, and also enhanced the chatbot.
+Yashwanth has completed the MFA implementation.
+
+**Next Steps**
+
+Manikanta will work on adjusting collaborator roles.
+Sanjana will focus on addressing security-related issues.
+Akshith will work on improving and polishing the UI.
+Yashwanth will continue working on the email functionality.
+
+**Dependencies & Blockers**
+
+The collaboration  feature is a dependency for the email feature. Manikanta is actively working on it to resolve this dependency as quickly as possible.
