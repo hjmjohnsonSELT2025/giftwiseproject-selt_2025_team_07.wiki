@@ -288,6 +288,20 @@ No major blockers or external dependencies were reported. Overall, the project i
 
 **Progress So Far**
 
+
+Manikanta completed work on the roles feature.
+Sanjana implemented an account lock mechanism after five failed login attempts.
+Akshith finished working on UI improvements.
+Yashwanth continued working on email notifications for order status updates.
+
+**Next Steps**
+
+All team members will focus on testing the UI for the tasks they completed and will make any necessary improvements based on the test results.
+
+**Dependencies & Blockers**
+
+No major blockers or external dependencies were identified. The project is progressing smoothly without any interruptions.
+
 The team continued making progress on Sprint 3. Manikanta identified the root cause for the earlier issue. The group also met with the TA and gathered valuable feedback and insights.
 
 **Next Steps**
@@ -346,3 +360,26 @@ Yashwanth will continue working on the email functionality.
 **Dependencies & Blockers**
 
 The collaboration  feature is a dependency for the email feature. Manikanta is actively working on it to resolve this dependency as quickly as possible.
+
+## 2025-12-12 – Team Discussion (In-Person)
+
+### Attendees: Manikanta, Sanjana, Yashwanth, Akshith
+
+**What We Did So Far**:
+
+What We Have Done So Far
+
+Manikanta completed work on the roles feature.
+Sanjana implemented an account lock mechanism after five failed login attempts.
+Akshith finished working on UI improvements.
+Yashwanth continued working on email notifications for order status updates.
+
+**Next Steps**
+
+All team members will focus on testing the UI for the tasks they completed and will make any necessary improvements based on the test results.
+
+**Dependencies & Blockers**
+
+No major blockers or external dependencies were identified. The project is progressing smoothly without any interruptions.
+
+
